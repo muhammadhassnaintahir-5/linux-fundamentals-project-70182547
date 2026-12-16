@@ -1,20 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Projects | Muhammad Hassnain Tahir</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Orbitron:wght@600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Muhammad Hassnain Tahir</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><a class="logo" href="index.html"><i></i>Hassnain</a><nav><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html" class=on>Projects</a><a href="contact.html">Contact</a></nav></header>
-<main>
-<h1>My <em>projects</em></h1>
-<p>Coursework and hands-on builds in robotics, electronics and software.</p>
-<div class="grid wide"><article class="card tilt"><b>🦾</b><h3>17-DOF humanoid robot</h3><p>Team Robo Rapters project covering setup, kinematics, joint speed and control.</p></article><article class="card tilt"><b>🔋</b><h3>AI battery health monitor</h3><p>In progress: an ESP32 and INA219 system to track the health of an 18650 Li-ion cell.</p></article><article class="card tilt"><b>🐳</b><h3>Linux fundamentals project</h3><p>This four-page portfolio site with scripts and a Dockerfile.</p></article></div><p><a class="btn" href="https://github.com/muhammadhassnaintahir-5">View my GitHub</a></p>
-</main>
-<footer>© 2026 Muhammad Hassnain Tahir <span><a href="https://github.com/muhammadhassnaintahir-5">GitHub</a> <a href="https://www.linkedin.com/in/muhammadhassnain-tahir-552374418">LinkedIn</a> <a href="mailto:70182547@student.uol.edu.pk">Email</a></span></footer>
-<script src="script.js"></script>
+  <header>
+    <a class="brand" href="index.html"><img src="images/logo.svg" alt="" width="36" height="36">Hassnain</a>
+    <nav><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html" aria-current="page">Projects</a><a href="contact.html">Contact</a></nav>
+  </header>
+  <main>
+    <h1>Projects</h1>
+    <section class="grid">
+      <article class="card"><h3>Hardened portfolio on AWS</h3><p>This website. It runs in an nginx:alpine Docker container on an Ubuntu EC2 server, with a firewall, key-only SSH, Bash scripts and cron jobs.</p><p class="tags">Linux, Docker, Bash, AWS</p></article>
+      <article class="card"><h3>17-DOF humanoid robot</h3><p>A team project with Robo Rapters for Introduction to Robotics, covering wiring, control, and forward and inverse kinematics.</p><p class="tags">Robotics, kinematics, servos</p></article>
+      <article class="card"><h3>AI battery health monitor</h3><p>A system in development to track the health of an 18650 lithium-ion cell using an ESP32, current and temperature sensors, and a KiCad schematic.</p><p class="tags">ESP32, KiCad, sensors</p></article>
+    </section>
+  </main>
+  <footer>
+    <p>© 2026 Muhammad Hassnain Tahir</p>
+    <p><a href="https://github.com/muhammadhassnaintahir-5">GitHub</a> <a href="https://www.linkedin.com/in/muhammadhassnain-tahir-552374418">LinkedIn</a></p>
+  </footer>
 </body>
 </html>
